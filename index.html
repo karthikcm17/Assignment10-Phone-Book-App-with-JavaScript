@@ -1,0 +1,73 @@
+<!-- Phone Book App with JavaScript -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Phonebook" content="Phone Book App with JavaScript">
+    <title>Phone Book</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <style>
+        body {
+            background: #cfe1f1;
+        }
+
+        h2 {
+            font-weight: bold;
+        }
+
+        .avatar {
+            width: 70px;
+            height: 70px;
+            border-radius: 50%;
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+            background: linear-gradient(135deg, #0d6efd, #6610f2);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .card {
+            width: 50%;
+            margin: auto;
+            text-align: end;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+        }
+
+        .search-box {
+            border-radius: 20px;
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="container py-5">
+        <h2 class="text-center mb-4">📱 Phone Book</h2>
+        <div class="row justify-content-center mb-4">
+            <div class="col-md-6 d-flex gap-2">
+                <input type="text" id="input" class="form-control search-box" placeholder="Search contact...">
+                <button class="btn btn-primary" onclick="search()">Search</button>
+            </div>
+        </div>
+        <div class="row" id="users"></div>
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="script.js"></script>
+</body>
+</html>
